@@ -1,0 +1,108 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <title>TradeQuest | Leaderboard</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="{% static 'css/style.css' %}">
+
+  <!-- FONT AWESOME -->
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+</head>
+
+<body class="purple-bg">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+
+    <div class="sidebar-top">
+
+      <img src="{% static 'images/logo.png' %}" class="sidebar-logo">
+
+    </div>
+
+    <nav class="sidebar-menu">
+
+      <a href="{% url 'home' %}">Home</a>
+
+      <a href="{% url 'dashboard' %}">Dashboard</a>
+
+      <a href="{% url 'profile' %}">Profile</a>
+
+      <a href="{% url 'leaderboard' %}" class="active">Leaderboard</a>
+
+      <a href="{% url 'news' %}">News</a>
+
+      <a href="{% url 'settings' %}">Settings</a>
+
+    </nav>
+
+    <div class="sidebar-bottom">
+
+      <a href="https://www.instagram.com/tradequestgame?igsh=MXZjaHBhdTMxZHUyeQ=="
+         target="_blank"
+         class="insta-link"
+         title="Instagram">
+
+        <i class="fa-brands fa-instagram"></i>
+
+      </a>
+
+    </div>
+
+  </aside>
+
+
+  <!-- MAIN -->
+  <main class="main-content">
+
+    <h2 class="page-title">
+
+      Global Leaderboard 🏆
+
+    </h2>
+
+    <div class="table-scroll">
+
+      <table class="dashboard-table">
+
+        <thead>
+
+          <tr>
+            <th>Rank</th>
+            <th>Trader Name</th>
+            <th>Total Trades</th>
+            <th>Total Profit (₹)</th>
+          </tr>
+
+        </thead>
+
+        <tbody id="leaderboardBody">
+
+          <!-- JS inject -->
+
+        </tbody>
+
+      </table>
+
+    </div>
+
+  </main>
+
+
+  <!-- JS -->
+  <script src="{% static 'js/leaderboard.js' %}"></script>
+
+  <script src="{% static 'js/common.js' %}"></script>
+
+</body>
+
+</html>

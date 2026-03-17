@@ -1,0 +1,259 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8" />
+
+<title>TradeQuest | News</title>
+
+<link rel="stylesheet" href="{% static 'css/style.css' %}" />
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+</head>
+
+
+<body class="purple-bg">
+
+
+<!-- SIDEBAR -->
+<aside class="sidebar">
+
+<div class="sidebar-top">
+
+<img src="{% static 'images/logo.png' %}"
+alt="TradeQuest Logo"
+class="sidebar-logo">
+
+</div>
+
+
+<nav class="sidebar-menu">
+
+<a href="{% url 'home' %}">Home</a>
+
+<a href="{% url 'dashboard' %}">Dashboard</a>
+
+<a href="{% url 'leaderboard' %}">Leaderboard</a>
+
+<a href="{% url 'profile' %}">Profile</a>
+
+<a href="{% url 'news' %}" class="active">News</a>
+
+<a href="{% url 'settings' %}">Settings</a>
+
+</nav>
+
+
+<div class="sidebar-bottom">
+
+<a href="https://www.instagram.com/tradequestgame?igsh=MXZjaHBhdTMxZHUyeQ=="
+target="_blank"
+class="insta-link"
+title="Instagram">
+
+<i class="fa-brands fa-instagram"></i>
+
+</a>
+
+</div>
+
+</aside>
+
+
+
+<!-- MAIN -->
+<main class="main-content">
+
+<h2 class="page-title">
+
+Stock Market News 📰
+
+</h2>
+
+
+<div class="news-grid">
+
+
+<div class="news-card">
+
+<h3>Sensex, Nifty end higher on IT stocks rally</h3>
+
+<p>
+Indian stock markets closed higher led by gains in IT and banking stocks.
+</p>
+
+<a href="https://www.moneycontrol.com/news/business/markets/" target="_blank">
+
+Read more
+
+</a>
+
+</div>
+
+
+<div class="news-card">
+
+<h3>US Federal Reserve signals possible rate cuts</h3>
+
+<p>
+Fed hints at easing monetary policy, boosting global market sentiment.
+</p>
+
+<a href="https://www.reuters.com/markets/" target="_blank">
+
+Read more
+
+</a>
+
+</div>
+
+
+<div class="news-card">
+
+<h3>Apple shares rise after strong earnings report</h3>
+
+<p>
+Apple beats analyst expectations driven by iPhone and services revenue.
+</p>
+
+<a href="https://www.cnbc.com/stocks/" target="_blank">
+
+Read more
+
+</a>
+
+</div>
+
+
+<div class="news-card">
+
+<h3>Tesla stock jumps on EV demand outlook</h3>
+
+<p>
+Tesla shares gain as analysts remain optimistic about EV growth.
+</p>
+
+<a href="https://www.bloomberg.com/markets" target="_blank">
+
+Read more
+
+</a>
+
+</div>
+
+
+<div class="news-card">
+
+<h3>Banking stocks surge after RBI policy update</h3>
+
+<p>
+RBI keeps interest rates unchanged, boosting banking sector stocks.
+</p>
+
+<a href="https://economictimes.indiatimes.com/markets" target="_blank">
+
+Read more
+
+</a>
+
+</div>
+
+
+<div class="news-card">
+
+<h3>IT sector stocks gain on weak rupee</h3>
+
+<p>
+Export-oriented IT companies benefit from depreciation in rupee.
+</p>
+
+<a href="https://www.livemint.com/market" target="_blank">
+
+Read more
+
+</a>
+
+</div>
+
+
+<div class="news-card">
+
+<h3>Gold prices slip as equity markets strengthen</h3>
+
+<p>
+Investors shift focus from safe-haven assets to equities.
+</p>
+
+<a href="https://www.marketwatch.com/investing" target="_blank">
+
+Read more
+
+</a>
+
+</div>
+
+
+<div class="news-card">
+
+<h3>Global markets mixed amid inflation concerns</h3>
+
+<p>
+Asian and European markets show mixed trends due to inflation worries.
+</p>
+
+<a href="https://www.reuters.com/world/" target="_blank">
+
+Read more
+
+</a>
+
+</div>
+
+
+<div class="news-card">
+
+<h3>Crypto-linked stocks show volatility</h3>
+
+<p>
+Bitcoin movement impacts crypto-related stocks.
+</p>
+
+<a href="https://www.coindesk.com/markets/" target="_blank">
+
+Read more
+
+</a>
+
+</div>
+
+
+<div class="news-card">
+
+<h3>IPO market heats up in India</h3>
+
+<p>
+Several companies line up for IPOs amid strong investor demand.
+</p>
+
+<a href="https://www.moneycontrol.com/ipo/" target="_blank">
+
+Read more
+
+</a>
+
+</div>
+
+
+</div>
+
+</main>
+
+
+</body>
+
+</html>

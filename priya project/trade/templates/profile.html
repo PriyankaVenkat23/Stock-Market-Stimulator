@@ -1,0 +1,138 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8" />
+
+  <title>TradeQuest | Profile</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="{% static 'css/style.css' %}" />
+
+  <!-- FONT AWESOME -->
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+</head>
+
+<body class="purple-bg">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+
+    <div class="sidebar-top">
+
+      <img src="{% static 'images/logo.png' %}" class="sidebar-logo" />
+
+    </div>
+
+    <nav class="sidebar-menu">
+
+      <a href="{% url 'home' %}">Home</a>
+
+      <a href="{% url 'dashboard' %}">Dashboard</a>
+
+      <a href="{% url 'profile' %}" class="active">Profile</a>
+
+      <a href="{% url 'leaderboard' %}">Leaderboard</a>
+
+      <a href="{% url 'news' %}">News</a>
+
+      <a href="{% url 'settings' %}">Settings</a>
+
+    </nav>
+
+    <div class="sidebar-bottom">
+
+      <a href="https://www.instagram.com/tradequestgame?igsh=MXZjaHBhdTMxZHUyeQ=="
+         target="_blank"
+         class="insta-link">
+
+        <i class="fa-brands fa-instagram"></i>
+
+      </a>
+
+    </div>
+
+  </aside>
+
+
+  <!-- MAIN -->
+  <main class="main-content">
+
+    <h2 class="page-title">My Profile</h2>
+
+    <!-- PROFILE CARD -->
+    <div class="profile-card">
+
+      <!-- AVATAR -->
+      <img id="profileAvatar"
+           class="profile-avatar"
+           src="{% static 'images/default-avatar.png' %}"
+           alt="Avatar" />
+
+      <h3 id="profileName"></h3>
+
+      <p class="profile-id">
+        ID: <span id="profileId">{{username}}</span>
+      </p>
+
+      <hr>
+
+      <!-- STATS -->
+      <div class="profile-stats">
+
+        <div>
+          <h4 id="totalBuys">0</h4>
+          <p>Total Buys</p>
+        </div>
+
+        <div>
+          <h4 id="totalSells">0</h4>
+          <p>Total Sells</p>
+        </div>
+
+        <div>
+          <h4 id="totalProfit">₹0</h4>
+          <p>Total Profit</p>
+        </div>
+
+        <div>
+          <h4 id="totalLoss">₹0</h4>
+          <p>Total Loss</p>
+        </div>
+
+      </div>
+
+      <h3 class="balance-text">
+        Balance: <span id="profileBalance">{{balance}}</span>
+      </h3>
+
+
+      <!-- ACTION BUTTONS -->
+      <div class="profile-actions">
+
+        <button id="logoutBtn" class="secondary-btn">
+          Logout
+        </button>
+
+        <button id="deleteBtn" class="danger-btn">
+          Delete Account
+        </button>
+
+      </div>
+
+    </div>
+
+  </main>
+
+
+  <!-- JS -->
+  <script src="{% static 'js/profile.js' %}"></script>
+
+</body>
+
+</html>

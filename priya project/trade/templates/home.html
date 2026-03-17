@@ -1,0 +1,98 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>TradeQuest | Home</title>
+
+  <!-- MAIN CSS -->
+  <link rel="stylesheet" href="{% static 'css/style.css' %}">
+
+  <!-- FONT AWESOME -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+</head>
+
+<body class="purple-bg">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+
+    <div class="sidebar-top">
+      <img src="{% static 'images/logo.png' %}" 
+           alt="TradeQuest Logo" 
+           class="sidebar-logo">
+    </div>
+
+    <nav class="sidebar-menu">
+      <a href="{% url 'home' %}" class="active">Home</a>
+      <a href="{% url 'dashboard' %}">Dashboard</a>
+      <a href="{% url 'profile' %}">Profile</a>
+      <a href="{% url 'leaderboard' %}">Leaderboard</a>
+      <a href="{% url 'news' %}">News</a>
+      <a href="{% url 'settings' %}">Settings</a>
+    </nav>
+
+    <!-- INSTAGRAM -->
+    <div class="sidebar-bottom">
+      <a
+        href="https://www.instagram.com/tradequestgame?igsh=MXZjaHBhdTMxZHUyeQ=="
+        target="_blank"
+        class="insta-link"
+        title="Instagram"
+      >
+        <i class="fa-brands fa-instagram"></i>
+      </a>
+    </div>
+
+  </aside>
+
+
+  <!-- MAIN CONTENT -->
+  <main class="main-content">
+
+    <!-- USER AVATAR -->
+    <div class="user-avatar">
+      <img 
+        id="userAvatar"
+        src="{% static 'images/ava5.jpg' %}" 
+        alt="User Avatar">
+    </div>
+
+
+    <!-- WELCOME -->
+    <h2 class="welcome-text">
+Welcome {{ username }} To The TradeQuest 👋
+</h2>
+
+<div class="balance-card">
+<p>Your Trading Balance</p>
+<h1 id="balanceAmount">₹ {{ balance }}</h1>
+</div>
+
+
+    <!-- ACTION BUTTONS -->
+    <div class="home-actions">
+
+      <a href="{% url 'buy' %}" class="primary-btn big">
+        BUY
+      </a>
+
+      <a href="{% url 'sell' %}" class="secondary-btn big">
+        SELL
+      </a>
+
+    </div>
+
+  </main>
+
+
+  <!-- JS -->
+  <script src="{% static 'js/script.js' %}"></script>
+  <script src="{% static 'js/common.js' %}"></script>
+
+</body>
+</html>

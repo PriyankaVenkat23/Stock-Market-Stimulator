@@ -1,0 +1,109 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8" />
+
+  <title>TradeQuest | Dashboard</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="{% static 'css/style.css' %}" />
+
+  <!-- FONT AWESOME -->
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+</head>
+
+
+<body class="purple-bg">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+
+    <div class="sidebar-top">
+
+      <img src="{% static 'images/logo.png' %}" class="sidebar-logo" />
+
+    </div>
+
+    <nav class="sidebar-menu">
+
+      <a href="{% url 'home' %}">Home</a>
+
+      <a href="{% url 'dashboard' %}" class="active">Dashboard</a>
+
+      <a href="{% url 'profile' %}">Profile</a>
+
+      <a href="{% url 'leaderboard' %}">Leaderboard</a>
+
+      <a href="{% url 'news' %}">News</a>
+
+      <a href="{% url 'settings' %}">Settings</a>
+
+    </nav>
+
+
+    <div class="sidebar-bottom">
+
+      <a href="https://www.instagram.com/tradequestgame?igsh=MXZjaHBhdTMxZHUyeQ=="
+         target="_blank"
+         class="insta-link">
+
+        <i class="fa-brands fa-instagram"></i>
+
+      </a>
+
+    </div>
+
+  </aside>
+
+
+  <!-- MAIN CONTENT -->
+
+  <main class="main-content">
+
+    <h2 class="page-title">Trade Dashboard</h2>
+
+    <div class="table-wrapper">
+
+      <table class="dashboard-table">
+
+        <thead>
+
+          <tr>
+            <th>DATE & TIME</th>
+            <th>STOCK</th>
+            <th>QTY</th>
+            <th>BUY PRICE</th>
+            <th>SELL PRICE</th>
+            <th>P / L</th>
+          </tr>
+
+        </thead>
+
+        <tbody id="dashboardBody"></tbody>
+
+      </table>
+
+    </div>
+
+
+    <p id="noTrades" class="no-data">
+
+      No trades yet
+
+    </p>
+
+  </main>
+
+
+  <!-- JS -->
+  <script src="{% static 'js/dashboard.js' %}"></script>
+
+</body>
+
+</html>

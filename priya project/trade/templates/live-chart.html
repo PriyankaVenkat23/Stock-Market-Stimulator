@@ -1,0 +1,157 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8" />
+
+  <title>TradeQuest | Live Chart</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="{% static 'css/style.css' %}" />
+
+  <!-- FONT AWESOME -->
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+</head>
+
+
+<body class="purple-bg">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar" id="sidebar">
+
+    <div class="sidebar-top">
+
+      <img src="{% static 'images/logo.png' %}" class="sidebar-logo" />
+
+    </div>
+
+    <nav class="sidebar-menu">
+
+      <a href="{% url 'home' %}" class="nav-link">Home</a>
+
+      <a href="{% url 'buy' %}" class="nav-link">Buy</a>
+
+      <a href="{% url 'sell' %}" class="nav-link">Sell</a>
+
+      <a href="{% url 'dashboard' %}" class="nav-link">Dashboard</a>
+
+      <a href="{% url 'profile' %}" class="nav-link">Profile</a>
+
+      <a href="{% url 'leaderboard' %}" class="nav-link">Leaderboard</a>
+
+      <a href="{% url 'news' %}" class="nav-link">News</a>
+
+      <a href="{% url 'settings' %}" class="nav-link">Settings</a>
+
+    </nav>
+
+
+    <div class="sidebar-bottom">
+
+      <a href="https://www.instagram.com/tradequestgame?igsh=MXZjaHBhdTMxZHUyeQ=="
+         target="_blank"
+         class="insta-link">
+
+        <i class="fa-brands fa-instagram"></i>
+
+      </a>
+
+    </div>
+
+  </aside>
+
+
+
+  <!-- MAIN -->
+  <main class="main-content">
+
+    <h2 class="page-title">Live Market</h2>
+
+
+    <!-- STOCK INFO -->
+    <div class="live-info">
+
+      <p><b>Stock:</b> <span id="stockName"></span></p>
+
+      <p><b>Quantity:</b> <span id="stockQty"></span></p>
+
+      <p><b>Entry Price:</b> ₹<span id="entryPrice"></span></p>
+
+      <p><b>Current Price:</b> ₹<span id="currentPrice"></span></p>
+
+      <p><b>P / L:</b> <span id="plValue"></span></p>
+
+    </div>
+
+
+
+    <!-- GRAPH -->
+    <div class="chart-box">
+
+      <canvas id="liveChart"></canvas>
+
+    </div>
+
+
+
+    <!-- SELL BUTTON -->
+    <button id="sellNowBtn" class="primary-btn big">
+
+      SELL
+
+    </button>
+
+  </main>
+
+
+
+  <!-- EXIT CONFIRM MODAL -->
+  <div class="modal" id="exitModal">
+
+    <div class="modal-content">
+
+      <span class="modal-close" id="closeExit">&times;</span>
+
+      <h3>Exit Trade?</h3>
+
+      <p>Do you want to continue the trade or stop it?</p>
+
+      <div class="modal-actions">
+
+        <button id="continueTrade" class="secondary-btn">
+
+          Continue Trade
+
+        </button>
+
+        <button id="stopTrade" class="primary-btn">
+
+          Stop Trade
+
+        </button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+
+  <!-- CHART JS -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <!-- PAGE JS -->
+  <script src="{% static 'js/live-chart.js' %}"></script>
+
+  <script src="{% static 'js/common.js' %}"></script>
+
+
+</body>
+
+</html>

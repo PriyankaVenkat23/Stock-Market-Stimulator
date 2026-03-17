@@ -1,0 +1,231 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8" />
+
+  <title>TradeQuest | Trade Summary</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="{% static 'css/style.css' %}" />
+
+  <!-- FONT AWESOME -->
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+</head>
+
+<body class="purple-bg">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+
+    <div class="sidebar-top">
+      <img src="{% static 'images/logo.png' %}" class="sidebar-logo" />
+    </div>
+
+    <nav class="sidebar-menu">
+
+      <a href="{% url 'home' %}">Home</a>
+
+      <a href="{% url 'dashboard' %}">Dashboard</a>
+
+      <a href="{% url 'leaderboard' %}">Leaderboard</a>
+
+      <a href="{% url 'profile' %}">Profile</a>
+
+      <a href="{% url 'news' %}">News</a>
+
+      <a href="{% url 'settings' %}">Settings</a>
+
+    </nav>
+
+    <div class="sidebar-bottom">
+
+      <a href="https://www.instagram.com/tradequestgame?igsh=MXZjaHBhdTMxZHUyeQ=="
+         target="_blank"
+         class="insta-link">
+
+        <i class="fa-brands fa-instagram"></i>
+
+      </a>
+
+    </div>
+
+  </aside>
+
+
+  <!-- MAIN -->
+  <main class="main-content">
+
+    <h2 class="page-title">Trade Summary</h2>
+
+    <div class="summary-card">
+
+      <p><b>User:</b> <span id="tsUser"></span></p>
+
+      <p><b>Stock:</b> <span id="tsStock"></span></p>
+
+      <p><b>Quantity:</b> <span id="tsQty"></span></p>
+
+      <p><b>Opening Price:</b> ₹<span id="tsOpen"></span></p>
+
+      <p><b>Current Price:</b> ₹<span id="tsCurrent"></span></p>
+
+      <p><b>Commission:</b> ₹1</p>
+
+      <hr>
+
+      <h3>
+        Profit / Loss :
+        <span id="tsPL"></span>
+      </h3>
+
+    </div>
+
+
+    <div class="summary-actions">
+
+      <a href="{% url 'buy' %}" class="secondary-btn big">
+
+        Trade Again
+
+      </a>
+
+      <a href="{% url 'dashboard' %}" class="primary-btn big">
+
+        Go to Dashboard
+
+      </a>
+
+    </div>
+
+  </main>
+
+
+  <!-- JS -->
+  <script src="{% static 'js/trade-summary.js' %}"></script>
+
+  <script src="{% static 'js/common.js' %}"></script>
+
+</body>
+
+</html>{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8" />
+
+  <title>TradeQuest | Trade Summary</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="{% static 'css/style.css' %}" />
+
+  <!-- FONT AWESOME -->
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+</head>
+
+<body class="purple-bg">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+
+    <div class="sidebar-top">
+      <img src="{% static 'images/logo.png' %}" class="sidebar-logo" />
+    </div>
+
+    <nav class="sidebar-menu">
+
+      <a href="{% url 'home' %}">Home</a>
+
+      <a href="{% url 'dashboard' %}">Dashboard</a>
+
+      <a href="{% url 'leaderboard' %}">Leaderboard</a>
+
+      <a href="{% url 'profile' %}">Profile</a>
+
+      <a href="{% url 'news' %}">News</a>
+
+      <a href="{% url 'settings' %}">Settings</a>
+
+    </nav>
+
+    <div class="sidebar-bottom">
+
+      <a href="https://www.instagram.com/tradequestgame?igsh=MXZjaHBhdTMxZHUyeQ=="
+         target="_blank"
+         class="insta-link">
+
+        <i class="fa-brands fa-instagram"></i>
+
+      </a>
+
+    </div>
+
+  </aside>
+
+
+  <!-- MAIN -->
+  <main class="main-content">
+
+    <h2 class="page-title">Trade Summary</h2>
+
+    <div class="summary-card">
+
+      <p><b>User:</b> <span id="tsUser"></span></p>
+
+      <p><b>Stock:</b> <span id="tsStock"></span></p>
+
+      <p><b>Quantity:</b> <span id="tsQty"></span></p>
+
+      <p><b>Opening Price:</b> ₹<span id="tsOpen"></span></p>
+
+      <p><b>Current Price:</b> ₹<span id="tsCurrent"></span></p>
+
+      <p><b>Commission:</b> ₹1</p>
+
+      <hr>
+
+      <h3>
+        Profit / Loss :
+        <span id="tsPL"></span>
+      </h3>
+
+    </div>
+
+
+    <div class="summary-actions">
+
+      <a href="{% url 'buy' %}" class="secondary-btn big">
+
+        Trade Again
+
+      </a>
+
+      <a href="{% url 'dashboard' %}" class="primary-btn big">
+
+        Go to Dashboard
+
+      </a>
+
+    </div>
+
+  </main>
+
+
+  <!-- JS -->
+  <script src="{% static 'js/trade-summary.js' %}"></script>
+
+  <script src="{% static 'js/common.js' %}"></script>
+
+</body>
+
+</html>

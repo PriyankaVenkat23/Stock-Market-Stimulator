@@ -1,0 +1,85 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>TradeQuest | Signup</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="{% static 'css/style.css' %}">
+
+</head>
+
+<body class="purple-bg">
+
+  <div class="auth-container">
+
+    <!-- LOGO -->
+    <img src="{% static 'images/logo.png' %}" class="logo small">
+
+    <div class="auth-box">
+
+      <h2>Create Account</h2>
+
+      <!-- FORM -->
+      <form method="POST">
+
+        {% csrf_token %}
+
+        <input
+          type="text"
+          name="name"
+          placeholder="Full Name"
+          required
+        >
+
+        <input
+          type="text"
+          name="mobile"
+          placeholder="Mobile Number"
+          required
+        >
+
+        <input
+          type="password"
+          name="password"
+          placeholder="Create Password"
+          required
+        >
+
+        <!-- GENDER -->
+        <div class="gender-box">
+
+          <label>
+            <input type="radio" name="gender" value="male" required>
+            Male
+          </label>
+
+          <label>
+            <input type="radio" name="gender" value="female">
+            Female
+          </label>
+
+        </div>
+
+        <button type="submit" class="primary-btn full">
+          Signup
+        </button>
+
+      </form>
+
+      <p class="switch-text">
+
+        Already have an account?
+
+        <a href="{% url 'login' %}">Login</a>
+
+      </p>
+
+    </div>
+
+  </div>
+
+</body>
+</html>
